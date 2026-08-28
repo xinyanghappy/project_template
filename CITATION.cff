@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this template, please cite it as below."
+title: "project-template: A polyglot research-pipeline template for empirical business research"
+abstract: "A GitHub template repository implementing a five-step empirical research pipeline (data download, transformation, figures, analysis tables, and provenance reporting) with parallel implementations in R and Python, plus a Stata implementation of the analysis-and-tables step. Companion to the example-project teaching hub."
+authors:
+  - family-names: Weisbrod
+    given-names: Eric H.
+    orcid: "https://orcid.org/0000-0002-8814-250X"
+    affiliation: "School of Business, University of Kansas"
+type: software
+license: CC-BY-4.0
+url: "https://github.com/eweisbrod/project-template"
+repository-code: "https://github.com/eweisbrod/project-template"
+keywords:
+  - reproducible research
+  - empirical research
+  - accounting
+  - finance
+  - R
+  - Python
+  - Stata
+  - WRDS
+  - data and code sharing policy
+  - template repository
